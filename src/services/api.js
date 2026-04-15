@@ -1,4 +1,4 @@
-const AEM_ENDPOINT = "http://localhost:4502/content/cq:graphql/TDTraining/endpoint.json";
+const AEM_ENDPOINT = "https://rudolph-hermitlike-hypercritically.ngrok-free.dev/content/cq:graphql/TDTraining/endpoint.json";
 
 export const fetchData  = async () => {
   const query = {
