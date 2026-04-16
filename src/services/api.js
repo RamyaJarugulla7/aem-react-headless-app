@@ -56,7 +56,8 @@ export const fetchData  = async () => {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "Authorization": "Basic " + btoa("admin:admin")
+      "Authorization": "Basic " + btoa("admin:admin"),
+      "ngrok-skip-browser-warning": "true"
     },
     body: JSON.stringify(query),
   });

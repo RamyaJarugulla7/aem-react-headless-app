@@ -94,13 +94,13 @@ const Articles = () => {
                     {art.author && (
                         <div className="author-section">
 
-                            {art.author.profileImage?._path && (
+                            {/* {art.author.profileImage?._path && (
                                 <img
                                     src={`http://localhost:4502${art.author.profileImage._path}`}
                                     alt="author"
                                     className="author-image"
                                 />
-                            )}
+                            )} */}
 
                             <div>
                                 <div className="author-name">{art.author.name}</div>

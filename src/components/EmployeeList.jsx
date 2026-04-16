@@ -27,3 +27,21 @@ const EmployeeList = () => {
 };
 
 export default EmployeeList;
+
+
+// tdcfmList {
+//         items {
+//           name
+//           role {
+//             plaintext
+//           }
+//           id
+//           dateOfJoining
+//         }
+//       }
+//       newModelList {
+//         items {
+//           departmentId
+//           departmentName
+//         }
+//       }
